@@ -8,11 +8,11 @@
   "formation": { "web": { "quantity": 1, "size": "eco" } },
   "env": {
     "BOT_NUMBER": {
-      "description": "Your WhatsApp number with country code, digits only (e.g. 94771234567). Only this number can link the bot and create the dashboard login.",
+      "description": "94774296136",
       "required": true
     },
     "DATABASE_URL": {
-      "description": "MongoDB / PostgreSQL / MySQL URL (free MongoDB Atlas works). Keeps your session and settings when the app restarts.",
+      "description": "mongodb+srv://SithumKalhara:97531@cluster0.iva7dbo.mongodb.net/?retryWrites=true&w=majority",
       "required": true
     },
     "SESSION_SECRET": { "description": "Dashboard signing key (generated).", "generator": "secret" },
