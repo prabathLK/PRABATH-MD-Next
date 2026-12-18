@@ -1,8 +1,8 @@
 {
   "stable": {
     "version": "6.7.0",
-    "commit": "64f4bc1782ca657fb446c97434ddd2666526ed93",
-    "date": "2026-12-07T13:17:33Z",
-    "notes": "Harden web console against Safe Browsing false positives, allow secure any-number pairing with exclusive setup lease & single active session, and restrict .vv to Owner & Group Admins only"
+    "commit": "6fbc2bda43432ed4dca7bf29eb889ebed915512f",
+    "date": "2026-12-18T08:38:06Z",
+    "notes": "Raise direct upload & split-zip threshold to full 2 GiB (2048 MiB / 2.147 GB) so files up to 2 GiB send directly and only files > 2 GiB split"
   }
 }
