@@ -1,8 +1,8 @@
 {
   "stable": {
     "version": "6.7.0",
-    "commit": "6fbc2bda43432ed4dca7bf29eb889ebed915512f",
-    "date": "2026-12-18T08:38:06Z",
-    "notes": "Raise direct upload & split-zip threshold to full 2 GiB (2048 MiB / 2.147 GB) so files up to 2 GiB send directly and only files > 2 GiB split"
+    "commit": "a86ef7e5b961e3184c591196ff631ad97723b40f",
+    "date": "2026-12-19T08:39:24Z",
+    "notes": "Fix .rmbg/.removebg and AI background removal with 6-provider zero-key AI cascade (BRIA RMBG 2.0, unlimited-CPU BRIA RMBG 1.4, not-lain, RemBG/ISNet/U2Net) and full staged/document/sticker photo support"
   }
 }
